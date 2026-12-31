@@ -1,10 +1,10 @@
-# PatchBrief
+# Git Diff to Markdown · PatchBrief
 
 **Turn a Git diff into a focused set of review notes.** Built by [vbqu](https://github.com/vbqu).
 
 Click the exact line you want changed. When you finish, copy a Markdown brief for a teammate or a coding assistant. Deleted lines retain their old line numbers. The review stays in your tab.
 
-[Download the app and source](https://github.com/vbqu/PatchBrief/archive/refs/heads/main.zip) · [MIT license](LICENSE)
+[Download the app and source](https://github.com/vbqu/git-diff-to-markdown/archive/refs/heads/main.zip) · [MIT license](LICENSE)
 
 ![PatchBrief with an inline review note on an empty-cart edge case](preview.png)
 
